@@ -6,6 +6,8 @@ The module ships two sets of cart templates. The block class selects the Hyva te
 
 Product page: [kishansavaliya.com/magento-2-advancedcart.html](https://kishansavaliya.com/magento-2-advancedcart.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Free shipping progress bar above the cart items. It compares the quote base subtotal with the configured threshold (a base currency amount), fills a bar to the matching percentage and prints a progress or achieved message. The threshold and the remaining amount are converted to the store view currency before they are printed. The progress message supports a `{{remaining}}` placeholder for the formatted remaining amount.
@@ -231,7 +233,7 @@ Disabling the module leaves the `panth_order_note` columns on `quote`, `sales_or
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-advancedcart.html](https://kishansavaliya.com/magento-2-advancedcart.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-advancedcart/issues](https://github.com/mage2sk/module-advancedcart/issues)
 
