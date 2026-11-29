@@ -237,6 +237,10 @@ Disabling the module leaves the `panth_order_note` columns on `quote`, `sales_or
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-advancedcart/issues](https://github.com/mage2sk/module-advancedcart/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) describes each configuration group, where order notes appear, theme handling and a short troubleshooting list.
