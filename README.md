@@ -233,7 +233,7 @@ Disabling the module leaves the `panth_order_note` columns on `quote`, `sales_or
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-advancedcart.html](https://kishansavaliya.com/magento-2-advancedcart.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-advancedcart/issues](https://github.com/mage2sk/module-advancedcart/issues)
 
